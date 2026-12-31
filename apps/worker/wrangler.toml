@@ -1,0 +1,17 @@
+name = "sol-usdc-cex-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-31"
+workers_dev = true
+
+[vars]
+APP_ENV = "development"
+SOLANA_CLUSTER = "devnet"
+MARKET_SYMBOL = "SOL/USDC"
+
+[[durable_objects.bindings]]
+name = "MARKET_ROOM"
+class_name = "MarketRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["MarketRoom"]
